@@ -1,6 +1,6 @@
 # Firmware Tumbller épuré — SAÉ 3.2, jalon 1
 
-Base : firmware ELEGOO Tumbller V1.1 (2019-10-12). Calcul d'équilibre **identique bit à bit** (vérifié en simulation, voir `../../simulateur/RAPPORT_TESTS.md`).
+Base : firmware ELEGOO Tumbller V1.1 (2019-10-12). Calcul d'équilibre **identique bit à bit** (vérifié en simulation, voir `../simulateur/RAPPORT_TESTS.md`).
 
 ## Compiler et téléverser
 
@@ -30,7 +30,7 @@ LEDs : éteintes = équilibre ; rouge fixe = arrêt/tombé ; rouge clignotant = 
 | `Tumbller_epure.ino` | `setup()` / `loop()` | Tumbller.ino |
 | `config.h` | brochage + **toutes** les constantes nommées | valeurs dispersées dans tous les fichiers |
 | `etat.h` | état de mouvement partagé | mode.h (MOTION_MODE) |
-| `equilibre.*` | ISR 5 ms : Kalman + PD/PI/D + PWM ★ ne pas modifier ★ | BalanceCar.h |
+| `equilibre.*` | ISR 5 ms : Kalman + PD/PI/D + PWM (ne pas modifier) | BalanceCar.h |
 | `filtre_kalman.*` | estimation de l'angle | KalmanFilter.* |
 | `moteurs.*` | pont en H + codeurs | BalanceCar.h |
 | `ultrasons.*` | distance frontale | Ultrasonic.h (partie ultrasons) |

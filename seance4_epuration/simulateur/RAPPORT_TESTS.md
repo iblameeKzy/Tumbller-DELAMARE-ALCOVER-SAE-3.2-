@@ -72,8 +72,8 @@ Le relevage d'origine (`5`) consiste en un unique coup de roues de 2 s, sans bal
 
 ```bash
 cd simulateur
-./construire.sh ../firmware/Tumbller_origine sim_origine # firmware d'origine
-./construire.sh ../firmware/Tumbller_epure   sim_epure   # firmware épuré
+./construire.sh ../../code_origine/Tumbller_origine sim_origine # firmware d'origine
+./construire.sh ../Tumbller_epure sim_epure # firmware épuré
 mkdir -p res && python3 comparer.py                   # non-régression (10 scénarios)
 python3 tracer.py                                     # figures dans figures/
 ./sim_epure equilibre realiste res/r.csv              # un scénario en mode réaliste
