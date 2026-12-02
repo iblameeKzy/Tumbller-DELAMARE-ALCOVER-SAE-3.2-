@@ -2,7 +2,7 @@
 
 Projet de SAÉ 3.2 du BUT GEII (IUT de Rouen), groupe A : Amaury ALCOVER et Mathieu DELAMARE.
 
-Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Il y a trois objectifs : remettre le robot en service en documentant les vérifications et en épurant son code, lui ajouter une fonction de redressement autonome, puis faire coopérer deux robots en maître/suiveur avec des modules ESP32.
+Le support du projet est le robot auto-équilibré ELEGOO Tumbller. Les objectifs sont de remettre le robot en service en documentant les vérifications et en épurant son code, puis de lui ajouter une fonction de redressement autonome.
 
 ## Contenu du dépôt
 
