@@ -1,0 +1,12 @@
+scénario               ticks 5ms ≠ moteurs  ≠ total  1re diff  attendu
+equilibre                  14000         0        0    
+poussee                     4000         0        0    
+deplacements                5200         0        0    
+rebond                      4000         0        0    
+demarrage_couche            2000         0        0    
+couche_arriere              2000         0        0    
+batterie_faible             2400         0        0    
+ultrasons                   1200         0        0    
+virage_puis_avance          2800      1020     1393    7.040 s  correction A3 (consigne de vitesse remise à 0 en virage, rotation remise à 0 en avance)
+bouton                      2800       400     1200    8.005 s  bouton redéfini : 1 appui = démarrage/relevage (origine : menu des modes supprimés)
+RESULTAT : NON-RÉGRESSION OK

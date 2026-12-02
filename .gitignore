@@ -1,0 +1,13 @@
+# Binaires du simulateur et traces générées
+simulateur/sim_*
+simulateur/res/*.csv
+# Compilation AVR
+build/
+*.o
+*.elf
+*.hex
+# IDE / système
+.vscode/
+.DS_Store
+Thumbs.db
+__pycache__/
